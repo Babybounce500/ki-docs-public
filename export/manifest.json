@@ -1,0 +1,73 @@
+{
+ "name": "KI-DOCS-PUBLIC",
+ "erstellt": "2026-12-15",
+ "anzahl": 48629,
+ "embedding_modell": "mistral-embed",
+ "dimension": 1024,
+ "vektor_datei": "vectors.f16.bin",
+ "vektor_format": "float16, little endian, zeilenweise, normiert (Skalarprodukt = Kosinus)",
+ "zeilen_datei": "chunks.jsonl",
+ "reihenfolge": "Zeile i in chunks.jsonl gehört zu Vektor i",
+ "felder": [
+  "id",
+  "tool",
+  "art",
+  "titel",
+  "pfad",
+  "url",
+  "quelle",
+  "text"
+ ],
+ "tools": [
+  {
+   "id": "claude",
+   "name": "Claude · Handbuch & Folien",
+   "anzahl": 162
+  },
+  {
+   "id": "claude-code",
+   "name": "Claude Code · Doku",
+   "anzahl": 7361
+  },
+  {
+   "id": "claude-api",
+   "name": "Claude API · Doku",
+   "anzahl": 10912
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI · Doku",
+   "anzahl": 3862
+  },
+  {
+   "id": "codex",
+   "name": "Codex · Doku",
+   "anzahl": 3006
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini · Doku",
+   "anzahl": 4168
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral · Doku",
+   "anzahl": 7709
+  },
+  {
+   "id": "replit",
+   "name": "Replit · Doku",
+   "anzahl": 3777
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe · Doku",
+   "anzahl": 7221
+  },
+  {
+   "id": "eodhd",
+   "name": "EODHD · Doku",
+   "anzahl": 451
+  }
+ ]
+}
